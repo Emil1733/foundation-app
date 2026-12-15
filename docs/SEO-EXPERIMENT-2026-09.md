@@ -292,6 +292,12 @@ The next intervention is intentionally limited to the five existing initial trea
 
 This is a measurement test, not a conclusion. No further copy expansion is planned until at least two to four weeks of post-deployment GSC data are available and the pages have enough impressions to compare CTR fairly. Sugar Land, Katy, and Cypress remain separate second-wave observations; their weaker or declining positions do not justify changing the initial cohort in this test. The discovered-but-not-indexed backlog (2,144 URLs) is also a separate crawl/indexing workstream and is not being altered by this title test.
 
+### 2026-12-15 snippet conversion follow-up
+
+The November 12-December 8 GSC comparison showed that the city-first title test increased visibility for some treatment pages but did not generate clicks: Cedar Park reached 724 query-filtered impressions at average position 9.0 with 0 clicks; Allen fell to 59 impressions at position 20.8 with 0 clicks; Lewisville held 615 impressions at position 10.2 with 0 clicks. A live Cedar Park SERP review also showed competing service results leading with concrete action signals such as a phone number, review evidence, or an inspection/estimate offer. FoundationRisk cannot claim those benefits without a verified provider, so the next test uses truthful action-oriented descriptions instead.
+
+Only the five initial treatment descriptions change. They now retain the local soil evidence while ending with a clear request to `request a property evaluation before choosing a scope`. Titles, H1s, body copy, controls, second-wave pages, URLs, canonicals, and provider claims remain unchanged. This isolates the description/CTA effect from the prior title-order test. No `free inspection`, warranty, rating, phone number, or contractor identity is being invented.
+
 The following high-impression pages were deliberately excluded:
 
 - Fort Worth has no usable soil record and remains indexable only through its documented GSC exception.
